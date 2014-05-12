@@ -19,3 +19,5 @@ These are specializations that a player may chose X(Read: Undecided and probably
 
 Jobs:
 These are essentially tasks that can be given out by other players, it will be accompanied by an "honor" system to help players when trusting eachother to carry out tasks
+
+Weight(tentative): To promote interaction with other mods (and rail systems) a players movement speed will be reduced linearly to a minimum of %10 (will begin to decrease at ~%50) 
