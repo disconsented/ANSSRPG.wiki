@@ -84,16 +84,26 @@ Here is where you specify the amount of XP gained for completing the associated 
 You will need to get the names from the registry writing function of the DisconUtils mod https://github.com/disconsented/DisconUtils
 
 Perks are similar as they follow mostly the same requirements as before however the requirements field is more complicated
+
 1.  "action": "HAVE"
 This can be replaced with 1 of 5 things (HAVE, DONT, LEVEL_EQUALS, LEVEL_GREATER, LEVEL_LESS)
+
 HAVE checks to see if the the entry in the name field (the slug for the perk) is present
+
 DONT checks to see if the then entry for the name field is NOT present
+
 LEVEL_EQUALS checks to see if the skill referred to in name field's level equals what is in extraData
+
 LEVEL_GREATER checks to see if the skill referred to in name field's level is greater than what is in extraData
+
 LEVEL_LESS checks to see if the skill referred to in name field's level is less than what is in extraData
+
 2. "name": "skill_name"
+
 This normally either should be a Perk Slug or Skill name
+
 3. "extraData": "6"
+
 Not used (current) outside LEVEL_...
 
 "pointCost": 0
@@ -103,16 +113,28 @@ Not used (current) outside LEVEL_...
 ANSSRPG currently has two commands
 
 1. perk
+
 *list current
+
 Will list the senders current perks
+
 *list all
+
 Will list all the perkSlugs found in the game
+
 *obtain [Perk Slug]
+
 Will attempt to obtain the perk associated with its slug
+
 *getinfo [Perk Slug]
+
 Will get the info for the perk
+
 *convertpoints X
+
 Will convert X minecraft levels into perk points
 
+
 2.Skill
+
 Just returns your skill level info
