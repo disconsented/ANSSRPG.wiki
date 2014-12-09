@@ -1,10 +1,15 @@
 # ANSSPRG Guide
 
 ## Installation 
-ANSSRPG installs like any other Forge mod however for those who are unsure:
-1. Install Minecraft Forge
-2. Insert ANSSRPG into the /mods/ folder created by Minecraft Forge
-3. Configure ANSSRPG - The mod will currently crash if it is not configured
+ANSSRPG installs like any other Forge mod.
+     
+However, those who are unfamiliar with installing Forge mods can follow these steps.
+
+1) Install Minecraft Forge
+
+2) Insert ANSSRPG into the /mods/ folder created by Minecraft Forge
+
+3) Configure ANSSRPG (It will crash if not properly configured)
 
 ## Configuration
 
