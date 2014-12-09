@@ -91,6 +91,7 @@ You will need the names from the registry writing function of the DisconUtils mo
 Perks are very similar, in that they follow the same requirements as before, however the fields are a little more difficult. There are 4 fields to complete:
 
 		1 – Action (This value can be 1 of 5 things; HAVE, DONT, LEVEL_EQUALS, LEVEL_GREATER, LEVEL_LESS)
+
 		2 – Name (This is the name of the skill.)
 
 		3 – extraData (This is the level of which the character can or cannot perform the skill)
