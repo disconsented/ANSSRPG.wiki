@@ -77,7 +77,7 @@ Within skills there are only 3 different field types you will be adjusting
 1. "name": "default_skillname"
 This is what you are going to name your skill, these need to be unique
 2. "name": "default_name"
-"default_name" here refers to a thing (block, entity, skill) that will be used within the skill. For example "dirt" would award the associated amount of XP once the action was completed
+"default_name" here refers to a thing (refer to https://github.com/disconsented/ANSSRPG/wiki/Vanilla-Registry-Names) that will be used within the skill. For example "dirt" would award the associated amount of XP once the action was completed
 3. "xp": 0,
 Here is where you specify the amount of XP gained for completing the associated action
 
