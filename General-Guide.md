@@ -5,11 +5,11 @@ ANSSRPG installs like any other Forge mod.
      
 However, those who are unfamiliar with installing Forge mods can follow these steps.
 
-1) Install Minecraft Forge [http://www.minecraftforge.net/wiki/Installation/Universal]
+1. Install Minecraft Forge [http://www.minecraftforge.net/wiki/Installation/Universal]
 
-2) Insert ANSSRPG into the /mods/ folder created by Minecraft Forge
+2. Insert ANSSRPG into the /mods/ folder created by Minecraft Forge
 
-3) Configure ANSSRPG (It will crash if not properly configured)
+3. Configure ANSSRPG (It will crash if not properly configured)
 
 If you encounter any problems, try running your configuration through http://jsonlint.com/ .
 
@@ -113,29 +113,29 @@ For action, here is some useful information.
 ## Usage
 ANSSRPG currently has two commands
 
-1. perk
+1. `perk`
 
-*list current
+ * `list current`
 
-Will list the senders current perks
+    * Will list the senders current perks
 
-*list all
+ * `list all`
 
-Will list all the perkSlugs found in the game
+    * Will list all the `perkSlugs` found in the game
 
-*obtain [Perk Slug]
+ * `obtain [perkSlug]`
 
-Will attempt to obtain the perk associated with its slug
+    * Will attempt to obtain the perk associated with its slug
 
-*getinfo [Perk Slug]
+ * `getinfo [perkSlug]`
 
-Will get the info for the perk
+    * Will get the info for the perk
 
-*convertpoints X
+ * `convertpoints [int]`
 
-Will convert X minecraft levels into perk points
+    * Will convert X minecraft levels into perk points
 
 
-2.Skill
+2. `skill`
 
-Just returns your skill level info
+ * Just returns your skill level info
