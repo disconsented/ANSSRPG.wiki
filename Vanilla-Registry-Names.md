@@ -1,11 +1,17 @@
-Entites: http://pastebin.com/zq7CHwBJ
+#Vanilla Registry Names
 
-Nothing special to do here just replace the "default_name" with "entity name" I.E. "Pig" (Case matters here)
+##Entities
 
-Blocks: http://pastebin.com/MMXSdxhL
+[List](http://pastebin.com/zq7CHwBJ)
 
-Replace "default_name" with the blocks name (ignore the "minecraft:" that is just showing its source) I.E. "dirt"
+Nothing special to do here just replace the `default_name` with `entity_name` I.E. `Pig` (Case matters here)
 
-Items: http://pastebin.com/EX8WR029
+##Blocks
+[List](http://pastebin.com/MMXSdxhL)
 
-Replace "default_name" with the items name (ignore the "minecraft:" that is just showing its source) I.E. "bow"
+Replace `default_name` with the `block_name` (ignore the `minecraft:` that is just showing its source) I.E. `dirt`
+
+##Items
+[List](http://pastebin.com/EX8WR029)
+
+Replace `default_name` with the `item_name` (ignore the `minecraft:` that is just showing its source) I.E. `bow`
