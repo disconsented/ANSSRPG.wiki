@@ -6,7 +6,7 @@
 * [ ] Skills (Creating Default Skills w/ Experience)
 * Fishing
    * [ ] Fishing will give experience.
-    Some fish will require a certain fishing level before they can be caught, otherwise they will always ‘escape’ the line. A higher fishing level will allow for quicker low*level fish to be gained, with a penalty for fishing experience after +5 fishing levels that the fish requires. (This is to prevent fish*farming.)
+   * [ ] Some fish will require a certain fishing level before they can be caught, otherwise they will always ‘escape’ the line. A higher fishing level will allow for quicker low*level fish to be gained, with a penalty for fishing experience after +5 fishing levels that the fish requires. (This is to prevent(over) fish farming.)
    * [ ] Further Discussion Needed
 * Cooking (Furnace)
     * Cooking will give experience.
