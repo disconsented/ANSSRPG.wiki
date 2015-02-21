@@ -42,7 +42,7 @@ Passive Effects
 Toggle-able Effects
 Titles (changeable, personalize-user in-game titles; purely for looks) [Perk implemented]
 
-Monster (Mob) Interaction Skill
+* Monster (Mob) Interaction Skill
 Allows the Player to use items to interact with Mobs.
 You can tame and breed animals.
 You can also purify cursed-Villagers (NPCs).
