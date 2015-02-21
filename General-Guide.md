@@ -100,15 +100,15 @@ Perks are very similar, in that they follow the same requirements as before, how
 
 For action, here is some useful information.
 
-•     HAVE checks to see if the entry is available (Do you have it, or not?).
+•     `HAVE` checks to see if the entry is available (Do you have it, or not?).
 
-•     DONT checks to see if the entry name is not present (Do you not have it.).
+•     `DONT` checks to see if the entry name is not present (Do you not have it.).
 
-•     LEVEL_EQUALS checks to see if the skill referred to in the name field’s is equal to what is in the extraData field.
+•     `LEVEL_EQUALS` checks to see if the skill referred to in the name field’s is equal to what is in the extraData field.
 
-•     LEVEL_GREATER checks to see if the skill referred to in the name field’s level is greater than what is in the extraData field.
+•     `LEVEL_GREATER` checks to see if the skill referred to in the name field’s level is greater than what is in the extraData field.
 
-•     LEVEL_LESS checks to see if the skill referred to in the name field’s level is less than what is in the extraData field.
+•     `LEVEL_LESS` checks to see if the skill referred to in the name field’s level is less than what is in the extraData field.
 
 ## Usage
 ANSSRPG currently has two commands
