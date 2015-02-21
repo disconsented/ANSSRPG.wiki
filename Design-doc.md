@@ -1,16 +1,16 @@
 # Features planned 
-* [ ] [ ] HQM Support (Tentative)
+* [ ] HQM Support (Tentative)
     Quests will be used as prerequisites for access to Perks.
     Quests can award Experience
 
 * [ ] Skills (Creating Default Skills w/ Experience)
-- Fishing
+* Fishing
    * [ ] Fishing will give experience.
-    Some fish will require a certain fishing level before they can be caught, otherwise they will always ‘escape’ the line. A higher fishing level will allow for quicker low-level fish to be gained, with a penalty for fishing experience after +5 fishing levels that the fish requires. (This is to prevent fish-farming.)
-   * [ ] (Further Discussion Needed)
-- Cooking (Furnace)
-Cooking will give experience.
-    * [ ] Some food items will require higher level of cooking, before the player will allow it to be cooked. A higher cooking level will also allow for a better successfully-cooked rate vs failed-cook rate. (Cooking rates will never be more than 80%, because no cook is perfect.)
+    Some fish will require a certain fishing level before they can be caught, otherwise they will always ‘escape’ the line. A higher fishing level will allow for quicker low*level fish to be gained, with a penalty for fishing experience after +5 fishing levels that the fish requires. (This is to prevent fish*farming.)
+   * [ ] Further Discussion Needed
+* Cooking (Furnace)
+    * Cooking will give experience.
+    * [ ] Some food items will require higher level of cooking, before the player will allow it to be cooked. A higher cooking level will also allow for a better successfully*cooked rate vs failed*cook rate. (Cooking rates will never be more than 80%, because no cook is perfect.)
     * [ ] Etc… Room for ideas! 
 
 * [ ] Block Interaction
@@ -39,10 +39,10 @@ Cooking will give experience.
 * [ ] Player Effects
      * [ ] Active Effects
      * [ ] Passive Effects
-     * [ ] Toggle-able Effects
-     * [ ] Titles (changeable, personalize-user in-game titles; purely for looks) [Perk implemented]
+     * [ ] Toggle*able Effects
+     * [ ] Titles (changeable, personalize*user in*game titles; purely for looks) [Perk implemented]
 
 * [ ] Monster (Mob) Interaction Skill
      * [ ] Allows the Player to use items to interact with Mobs.
      * [ ] You can tame and breed animals.
-     * [ ] You can also purify cursed-Villagers (NPCs).
+     * [ ] You can also purify cursed*Villagers (NPCs).
