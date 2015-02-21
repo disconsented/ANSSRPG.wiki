@@ -20,7 +20,7 @@ Note: There will eventually be pre-configured packs available (including valid d
 The Default Skill and Perk configurations will look like http://pastebin.com/9qspTNAa (Skills) and http://pastebin.com/e6UZ3TWC (Perks).
  
 
-```javascript
+```
   "blocks": [
     {
       "exp": [
@@ -51,7 +51,7 @@ The Default Skill and Perk configurations will look like http://pastebin.com/9qs
   ]
 ```
 
-```javascript
+```
   "blocks": [
     {
       "exp": [
@@ -69,7 +69,7 @@ The Default Skill and Perk configurations will look like http://pastebin.com/9qs
   ],
 ```
 
-```javascript
+```
   "blocks": [
   ],
 ``` 
@@ -80,35 +80,35 @@ Notice how I broke it down into 3 sections of code, this is to show that you can
 
 With the Skills Configuration, there are only 3 types of fields that you would adjust.
 
-		1 – Name (This is what you are going to name your skill, these need to be unique from one another)
+1. `name` - This is what you are going to name your skill, these need to be unique from one another.
 		
-		2 – Action (This value can be 1 of 5 things; HAVE, DONT, LEVEL_EQUALS, LEVEL_GREATER, & LEVEL_LESS)
+2. `action` - This value can be 1 of 5 things; `HAVE`, `DONT`, `LEVEL_EQUALS`, `LEVEL_GREATER`, & `LEVEL_LESS`.
 		
-		3 – XP (This is the amount of Experience gained for completing the associated action.)
+3. `xp` - This is the amount of Experience gained for completing the associated action.
  
 You will need the names from the registry writing function of the DisconUtils mod, found here: https://github.com/disconsented/DisconUtils
  
 Perks are very similar, in that they follow the same requirements as before, however the fields are a little more difficult. There are 4 fields to complete:
 
-		1 – Action (This value can be 1 of 5 things; HAVE, DONT, LEVEL_EQUALS, LEVEL_GREATER, LEVEL_LESS)
+1. `action` - This value can be 1 of 5 things; `HAVE`, `DONT`, `LEVEL_EQUALS`, `LEVEL_GREATER`, `LEVEL_LESS`.
 
-		2 – Name (This is the name of the skill.)
+2. `name` - This is the name of the skill.
 
-		3 – extraData (This is the level of which the character can or cannot perform the skill)
+3. `extraData` - This is the level of which the character can or cannot perform the skill.
 
-		4 – pointCost (How many points it costs to perform the skill.)
+4. `pointCost` - How many points it costs to perform the skill.
 
-For action, here is some useful information.
+For `action`, here is some useful information.
 
-•     `HAVE` checks to see if the entry is available (Do you have it, or not?).
+* `HAVE` - Checks to see if the entry is available (Do you have it, or not?).
 
-•     `DONT` checks to see if the entry name is not present (Do you not have it.).
+* `DONT` - Checks to see if the entry name is not present (Do you not have it.).
 
-•     `LEVEL_EQUALS` checks to see if the skill referred to in the name field’s is equal to what is in the extraData field.
+* `LEVEL_EQUALS` - Checks to see if the skill referred to in the name field’s is equal to what is in the extraData field.
 
-•     `LEVEL_GREATER` checks to see if the skill referred to in the name field’s level is greater than what is in the extraData field.
+* `LEVEL_GREATER` checks to see if the skill referred to in the name field’s level is greater than what is in the extraData field.
 
-•     `LEVEL_LESS` checks to see if the skill referred to in the name field’s level is less than what is in the extraData field.
+* `LEVEL_LESS` checks to see if the skill referred to in the name field’s level is less than what is in the extraData field.
 
 ## Usage
 ANSSRPG currently has two commands
