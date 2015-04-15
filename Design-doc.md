@@ -12,6 +12,7 @@
     * Cooking will give experience.
     * [ ] Some food items will require higher level of cooking, before the player will allow it to be cooked. A higher cooking level will also allow for a better successfully cooked rate vs failed cook rate. (Cooking rates will never be more than 80%, because no cook is perfect.) _(Tentative)_
     * [ ] Etc… Room for ideas! 
+    * Will require some heavy ASM, may not be currently possible
 
 * [ ] Block Interaction
     * [ ] Access to chests, workbenches, furnaces for smelting, etc.
