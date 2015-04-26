@@ -6,7 +6,7 @@
  * Apply over time to self
  * Apply permanent to self (likely this will be attributes discussed in #37)
  * Apply on action
-   1.  Block breaking, Apply to self
+   1. Block breaking, Apply to self
 
    2. Damaging entities, Apply to self or target
 
