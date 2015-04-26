@@ -6,10 +6,10 @@
  * Apply over time to self
  * Apply permanent to self
  * Apply on action
-  * Block breaking - Apply to self
-  * Damaging entities - Apply to self or target
-  * Crafting - Apply to self
-  * Taking damage (needs discussion) - Apply to self or target
+   * Block breaking - Apply to self
+   * Damaging entities - Apply to self or target
+   * Crafting - Apply to self
+   * Taking damage (needs discussion) - Apply to self or target
 
 
 # Tasks
