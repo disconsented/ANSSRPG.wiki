@@ -13,7 +13,7 @@
 
 
 # Tasks
-* Find a better name than 'Action's/Action Perks'
-* Create a 'TaskMaster' to handle everything
-* Create objects to handle the types
-* Ensure everything is persistent between restarts
+* [ ] Find a better name than 'Action's/Action Perks'
+* [ ] Create a 'TaskMaster' to handle everything
+* [ ] Create objects to handle the types
+* [ ] Ensure everything is persistent between restarts
