@@ -4,7 +4,7 @@
 * Action types:
  * Apply once to self
  * Apply over time to self
- * Apply permanent to self
+ * Apply permanent to self (likely this will be attributes discussed in #37)
  * Apply on action
    * Block breaking, Apply to self
    * Damaging entities, Apply to self or target
