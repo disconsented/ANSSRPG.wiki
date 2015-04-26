@@ -7,8 +7,11 @@
  * Apply permanent to self (likely this will be attributes discussed in #37)
  * Apply on action
    1.  Block breaking, Apply to self
+
    2. Damaging entities, Apply to self or target
+
    3. Crafting, Apply to self
+
    4. Taking damage (needs discussion), Apply to self or target
 
 
