@@ -10,4 +10,4 @@
  * Steps taken to resolve it:
  * Logs uploaded
 
-N.B. If you're looking for help via IRC read [this](http://programmers.stackexchange.com/questions/154676/etiquette-when-asking-questions-in-an-irc-channel)
+N.B. If you're looking for help via IRC read [this](http://programmers.stackexchange.com/a/154678)
