@@ -47,3 +47,5 @@
      * [ ] Allows the Player to use items to interact with Mobs.
      * [ ] You can tame and breed animals.
      * [ ] You can also purify cursed Villagers (NPCs).
+* [ ] Compound perks
+     * Unlock multiple perks as well but appears as a single perk
