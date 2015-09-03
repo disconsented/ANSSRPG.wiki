@@ -18,5 +18,7 @@
 
 ### How to configure
 The default config files should serve as an example
+WIP
 
 ### How to get registry information
+WIP
