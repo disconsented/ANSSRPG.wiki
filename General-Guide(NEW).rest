@@ -1,7 +1,0 @@
-[#]_ How to install
-[#]_ How to apply configs
-[#]_ How to configure
-[#]_ How to get registry information
-
-.. [#]How to install
---------------------
