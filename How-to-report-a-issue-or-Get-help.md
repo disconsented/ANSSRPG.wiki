@@ -10,4 +10,4 @@
  * Steps taken to resolve it:
  * Logs uploaded
 
-N.B. If you're looking for help via IRC read [this](http://programmers.stackexchange.com/a/154678)
+N.B. If you're looking for help via IRC read [this](https://workaround.org/getting-help-on-irc)
