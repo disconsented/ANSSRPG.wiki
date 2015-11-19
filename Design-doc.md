@@ -4,7 +4,7 @@
     Quests can award Experience
 
 * [ ] Skills (Creating Default Skills w/ Experience)
-* Fishing
+* <s>Fishing</s>
    * [ ] Fishing will give experience.
    * [ ] Some fish will require a certain fishing level before they can be caught, otherwise they will always ‘escape’ the line. A higher fishing level will allow for quicker low*level fish to be gained, with a penalty for fishing experience after +5 fishing levels that the fish requires. (This is to prevent(over) fish farming.) _(Tentative)_
    * [ ] Further Discussion Needed
