@@ -11,9 +11,7 @@
    * Further Discussion Needed</s>
    * **Does not fit within the scope of the mod.**
 * Cooking (Furnace)
-    * Cooking will give experience.
-    * Extracting items for a furnace will either grant experience or it will destory the item.
-    * **Requires editing of existing event to be cancelable.**
+    * Possible but there is an [issue with forge](http://www.minecraftforge.net/forum/index.php/topic,35094.0.html) stopping it.
 * Defence (armour/taking damage)
     * Experience awared based on damage taken.
     * Gate armour.
@@ -47,24 +45,28 @@
 * Auto Unlock Perks
 
 * Player Effects
-     * Active Effects
-     * Passive Effects (aka permanent) 
-     * Toggle-able Effects
-     * Titles (purely for looks) [Perk implemented]
+     * Active Effects.
+     * Passive Effects (aka permanent) .
+     * Toggle-able Effects.
+     * Titles (purely for looks) [Perk implemented].
 
-* Monster (Mob) Interaction Skill
+* Monster (Mob) Interaction Skill.
      * Allows the Player to use items to interact with Mobs.
      * You can tame and breed animals.
      * You can also purify cursed Villagers (NPCs).
 * Compound perks
-     * Unlock multiple perks as well but appears as a single perk
+     * Unlock multiple perks as well but appears as a single perk.
+* Initial Perks
+     * Presented at character creation(/?) to be chosen.
+     * I.E. Selecting a class/profession.
+
 * Resources
-    * Definable like perks and skills
-    * Regenerable in a variety of ways
-        * Actions like mining, fighting etc
-        * Time
-        * Consume resources
-    * Adjustable pool
-        * Perks to increase/decrease
-    * Used for active perks
+    * Definable like perks and skills.
+    * Regenerable in a variety of ways.
+        * Actions like mining, fighting etc.
+        * Time.
+        * Consume resources.
+    * Adjustable pool.
+        * Perks to increase/decrease.
+    * Used for perks (also probably replace perk points).
     * **In planning.**
