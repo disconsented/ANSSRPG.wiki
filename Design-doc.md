@@ -49,11 +49,13 @@
      * Passive Effects (aka permanent) .
      * Toggle-able Effects.
      * Titles (purely for looks) [Perk implemented].
+     * Custom particles(tentative).
 
 * Monster (Mob) Interaction Skill.
      * Allows the Player to use items to interact with Mobs.
      * You can tame and breed animals.
      * You can also purify cursed Villagers (NPCs).
+     * Possible.
 * Compound perks
      * Unlock multiple perks as well but appears as a single perk.
 * Initial Perks
@@ -62,11 +64,12 @@
 
 * Resources
     * Definable like perks and skills.
-    * Regenerable in a variety of ways.
+    * Regenerates in a variety of ways.
         * Actions like mining, fighting etc.
+            * For now just use existing events and level up.
         * Time.
         * Consume resources.
     * Adjustable pool.
         * Perks to increase/decrease.
-    * Used for perks (also probably replace perk points).
+    * Used for perks (also replaces perk points).
     * **In planning.**
